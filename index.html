@@ -64,21 +64,61 @@ output{font-variant-numeric:tabular-nums}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;flex-wrap:wrap}
 @media(max-width:760px){.hero,.project,.about{grid-template-columns:1fr;gap:36px}.hero{padding:48px 0}figure{max-width:340px;width:85%}nav{font-size:14px;padding:22px 0}nav div{gap:16px}.buttons{margin-top:24px;gap:20px}h1{font-size:clamp(51px,13vw,84px);margin:18px 0}.label{font-size:11px}section,.project{padding:36px 0}.about{gap:20px}.schema{padding:18px}.demo{font-size:15px}.brand{font-size:24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+#parksense{border:0;background:#102f33;color:#faf9f4;border-radius:22px;padding:clamp(22px,4vw,56px);margin-bottom:54px;scroll-margin-top:12px}
+#parksense .label{color:#a7e4cf}
+#parksense h2{margin:12px 0 20px}
+#parksense h2 em{color:#ff906f}
+#parksense p{color:#dfebea;max-width:68ch}
+#parksense h3{font-size:clamp(24px,3vw,34px);margin:0 0 16px}
+#parksense a:hover{color:#ffb29a}
+.casegrid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin:32px 0}
+.scenarios{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.scenarios button{width:auto;height:auto;padding:11px 13px;font-size:14px}
+.scenarios button[aria-pressed=true]{color:#102f33;background:#a7e4cf;border-color:#a7e4cf;font-weight:bold}
+.pass{background:#faf9f4;color:#102f33;padding:24px;border-radius:14px}
+#parksense .pass p{color:#314f52}
+.pass b{display:block;font-size:23px;line-height:1.25;letter-spacing:-.6px;padding:14px 0;border-top:1px dashed #a7b5b4;margin-top:14px}
+#parksense details{border-top:1px solid #527174;padding:16px 0}
+#parksense summary{font-weight:bold;cursor:pointer}
+#parksense details p{margin:12px 0}
+#parksense .feedback{margin-top:16px;display:inline-block;font-weight:bold}
+@media(max-width:760px){.casegrid{grid-template-columns:1fr;gap:22px}#parksense{font-size:16px}.pass{padding:18px}}
 </style>
 </head>
 <body id="top">
-<header class="wrap"><nav aria-label="Main"><a href="#top" class="brand" aria-label="Rijat Karki home">RK<span>.</span></a><div><a href="#work">Projects</a><a href="#about">About</a><a href="https://github.com/rijatkarki">GitHub ↗</a></div></nav></header>
+<header class="wrap"><nav aria-label="Main"><a href="#top" class="brand" aria-label="Rijat Karki home">RK<span>.</span></a><div><a href="#parksense">Projects</a><a href="#about">About</a><a href="https://github.com/rijatkarki">GitHub ↗</a></div></nav></header>
 <main class="wrap">
 <div class="hero">
 <div><div class="label status">Open to internships &amp; IT roles</div>
 <h1>Rijat Karki<em>.</em></h1>
 <p class="intro">I’m an IT student who loves AI and builds with Python and SQL. I’m always working on a project that teaches me something new.</p>
-<div class="buttons"><a class="btn" href="#work">View projects <span aria-hidden="true">↓</span></a><a href="#connect">Let’s build together</a></div>
+<div class="buttons"><a class="btn" href="#parksense">See my latest project <span aria-hidden="true">↓</span></a><a href="#connect">Let’s build together</a></div>
 </div>
 <figure><img src="rijat.jpg" alt="Portrait of Rijat Karki" width="1254" height="1254">
 <svg class="star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0V100M0 50H100M15 15L85 85M15 85L85 15" stroke="#f47549" stroke-width="12"/></svg>
 <figcaption><svg width="16" height="18" viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 21S1 12 1 9a8 8 0 0 1 16 0q0 4-8 12Z"/><circle cx="9" cy="9" r="3"/></svg>Alexandria, Virginia, USA</figcaption></figure>
 </div>
+<section id="parksense" aria-labelledby="pt">
+<div class="label">Currently working on &nbsp; / &nbsp; Product design</div>
+<h2 id="pt">ParkSense AI<em>.</em></h2>
+<p>I’m designing parking software for apartment communities. The question that got me started was simple. What happens when a resident comes home in a car the building has never seen?</p>
+<div class="casegrid">
+<div><h3>It’s 11:42 PM. The leasing office is closed.</h3>
+<p id="story">Your car is in the shop. You pull into your apartment lot in a rental. You’ve paid for parking, but your permit is tied to a different plate.</p>
+<div class="scenarios" role="group" aria-label="Try a parking scenario">
+<button aria-pressed="true">Rental car</button><button aria-pressed="false">Late guest</button><button aria-pressed="false">Blurry plate</button>
+</div></div>
+<div class="pass" aria-live="polite"><small>Concept preview · Fictional data</small>
+<b id="decision">One permit, one temporary switch</b>
+<p id="outcome">Confirm the rental and its return date. If property rules allow, the original car’s permit pauses and switches back automatically when the rental period ends.</p>
+</div></div>
+<details><summary>How would the camera know?</summary><p>It wouldn’t know who has permission. My plan is to use a compatible existing camera to read a plate or permit code. Software would check the property, parking zone and time against active permits in a database. An uncertain read would go to a person for review.</p><p>I want to test local processing on a small plug-in device so properties can avoid sending continuous video to the cloud. Camera compatibility and low-light accuracy still need testing.</p></details>
+<details><summary>What would residents and managers see?</summary><p>Residents could use a phone browser to request a rental switch, invite a guest by link or QR code, or share an assigned space while away if the property permits it. A parking assistant could answer questions using the building’s written rules and point to the relevant policy.</p><p>Managers would see unresolved cases, permit expirations and time-stamped entry and exit records. With reliable counts at every entrance and exit, the dashboard could estimate available spaces and show peak demand.</p></details>
+<details><summary>What should stay private?</summary><p>I’m designing for restricted access, short retention periods and a way to correct a bad match. No face recognition, passenger identification or automatic towing. A plate match says nothing about who drove the car.</p></details>
+<details><summary>What am I testing first?</summary><p>This page simulates three decisions. No camera or live resident database is connected. My first technical milestone is a Python and SQL prototype using fictional permits. I want to test expired passes, overlapping rental dates and misread plates before trying a camera in a controlled setting.</p><p>The first question for property managers is how many overnight parking disputes could be resolved by confirming a temporary vehicle change.</p></details>
+<a class="feedback" href="#connect">Have a parking story I should design for? ↗</a>
+</section>
 <section id="work"><h2>Selected projects<em>.</em></h2>
 <article class="project"><div><em class="label">01 / Python · Tkinter · JSON</em><h3>TabTap</h3>
 <p>I built a desktop point-of-sale demo that tracks orders, applies rewards and saves itemized receipts. I used JSON so customers can keep their points between visits.</p>
@@ -121,6 +161,16 @@ rows.forEach(row=>{
   }
   minus.onclick=()=>change(-1);
   plus.onclick=()=>change(1);
+});
+
+const storyFields=['story','decision','outcome'].map(id=>document.getElementById(id));
+const examples=[storyFields.map(el=>el.textContent),
+['A friend arrives to help you move. They have no parking pass yet, and the leasing office won’t reopen until morning.','Give the guest time to check in','If the building allows a grace period, start a 15-minute timer. The resident can approve a temporary guest pass by link. Unresolved visits go to staff for review.'],
+['Rain makes one character hard to read. The camera returns two possible plates. Only one belongs to a resident.','Unclear plate · Review needed','Keep the case open. Let staff confirm a permit code or correct the reading before deciding whether a parking rule applies.']];
+const scenarios=document.querySelectorAll('.scenarios button');
+scenarios.forEach((button,index)=>button.onclick=()=>{
+ scenarios.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ storyFields.forEach((el,i)=>el.textContent=examples[index][i]);
 });
 </script>
 </body></html>
