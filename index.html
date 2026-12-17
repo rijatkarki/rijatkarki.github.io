@@ -65,15 +65,15 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;flex-
 @media(max-width:760px){.hero,.project,.about{grid-template-columns:1fr;gap:36px}.hero{padding:48px 0}figure{max-width:340px;width:85%}nav{font-size:14px;padding:22px 0}nav div{gap:16px}.buttons{margin-top:24px;gap:20px}h1{font-size:clamp(51px,13vw,84px);margin:18px 0}.label{font-size:11px}section,.project{padding:36px 0}.about{gap:20px}.schema{padding:18px}.demo{font-size:15px}.brand{font-size:24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-#parksense{border:0;background:#102f33;color:#faf9f4;border-radius:22px;padding:clamp(22px,4vw,56px);margin-bottom:54px;scroll-margin-top:12px}
-#parksense .label{color:#a7e4cf}
-#parksense h2{margin:12px 0 20px}
-#parksense h2 em{color:#ff906f}
-#parksense p{color:#dfebea;max-width:68ch}
-#parksense h3{font-size:clamp(24px,3vw,34px);margin:0 0 16px}
-#parksense a:hover{color:#ffb29a}
+#parkcamera{border:0;background:#102f33;color:#faf9f4;border-radius:22px;padding:clamp(22px,4vw,56px);margin-bottom:54px;scroll-margin-top:12px}
+#parkcamera .label{color:#a7e4cf}
+#parkcamera h2{margin:12px 0 20px}
+#parkcamera h2 em{color:#ff906f}
+#parkcamera p{color:#dfebea;max-width:68ch}
+#parkcamera h3{font-size:clamp(24px,3vw,34px);margin:0 0 16px}
+#parkcamera a:hover{color:#ffb29a}
 .casegrid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin:32px 0}
-#parksense .visit{list-style:none;padding:0;margin:0}
+#parkcamera .visit{list-style:none;padding:0;margin:0}
 .visit li{position:relative;border-left:1px solid #578987;padding:0 0 24px 24px;margin-left:7px}
 .visit li:last-child{border-color:transparent;padding-bottom:0}
 .visit li:before{content:"";position:absolute;top:5px;left:-6px;width:11px;height:11px;border-radius:50%;background:#a7e4cf}
@@ -84,31 +84,31 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;flex-
 .pass dd{margin:0;text-align:right;font-weight:bold}
 .pass dt{color:#415b5b}
 .pass{background:#faf9f4;color:#102f33;padding:24px;border-radius:14px}
-#parksense .pass p{color:#314f52}
+#parkcamera .pass p{color:#314f52}
 .pass b{display:block;font-size:23px;line-height:1.25;letter-spacing:-.6px;padding:14px 0;border-top:1px dashed #a7b5b4;margin-top:14px}
-#parksense details{border-top:1px solid #527174;padding:16px 0}
-#parksense summary{font-weight:bold;cursor:pointer}
-#parksense details p{margin:12px 0}
-#parksense .feedback{margin-top:16px;display:inline-block;font-weight:bold}
-@media(max-width:760px){.casegrid{grid-template-columns:1fr;gap:22px}#parksense{font-size:16px}.pass{padding:18px}}
+#parkcamera details{border-top:1px solid #527174;padding:16px 0}
+#parkcamera summary{font-weight:bold;cursor:pointer}
+#parkcamera details p{margin:12px 0}
+#parkcamera .feedback{margin-top:16px;display:inline-block;font-weight:bold}
+@media(max-width:760px){.casegrid{grid-template-columns:1fr;gap:22px}#parkcamera{font-size:16px}.pass{padding:18px}}
 </style>
 </head>
 <body id="top">
-<header class="wrap"><nav aria-label="Main"><a href="#top" class="brand" aria-label="Rijat Karki home">RK<span>.</span></a><div><a href="#parksense">Projects</a><a href="#about">About</a><a href="https://github.com/rijatkarki">GitHub ↗</a></div></nav></header>
+<header class="wrap"><nav aria-label="Main"><a href="#top" class="brand" aria-label="Rijat Karki home">RK<span>.</span></a><div><a href="#parkcamera">Projects</a><a href="#about">About</a><a href="https://github.com/rijatkarki">GitHub ↗</a></div></nav></header>
 <main class="wrap">
 <div class="hero">
 <div><div class="label status">Open to internships &amp; IT roles</div>
 <h1>Rijat Karki<em>.</em></h1>
 <p class="intro">I’m an IT student who loves AI and builds with Python and SQL. I’m always working on a project that teaches me something new.</p>
-<div class="buttons"><a class="btn" href="#parksense">See my latest project <span aria-hidden="true">↓</span></a><a href="#connect">Let’s build together</a></div>
+<div class="buttons"><a class="btn" href="#parkcamera">See my latest project <span aria-hidden="true">↓</span></a><a href="#connect">Let’s build together</a></div>
 </div>
 <figure><img src="rijat.jpg" alt="Portrait of Rijat Karki" width="1254" height="1254">
 <svg class="star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0V100M0 50H100M15 15L85 85M15 85L85 15" stroke="#f47549" stroke-width="12"/></svg>
 <figcaption><svg width="16" height="18" viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 21S1 12 1 9a8 8 0 0 1 16 0q0 4-8 12Z"/><circle cx="9" cy="9" r="3"/></svg>Alexandria, Virginia, USA</figcaption></figure>
 </div>
-<section id="parksense" aria-labelledby="pt">
+<div id="parksense"></div><section id="parkcamera" aria-labelledby="pt">
 <div class="label">Currently working on · Laptop concept</div>
-<h2 id="pt">ParkSense AI<em>.</em></h2>
+<h2 id="pt">ParkCamera<em>.ai</em></h2>
 <p>I’m designing software that connects to existing parking cameras. The idea is to follow one vehicle from entry to exit, check its plate against a permit database and show management exactly how long it stayed in a parking area.</p>
 <div class="casegrid">
 <div><h3>One car. One visit.</h3>
@@ -131,7 +131,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;flex-
 <details open><summary>When should management get a message?</summary><p>A missing or unreadable plate would trigger an immediate review message with the time, camera ID and location. A readable plate with no resident match could belong to a guest. An active resident permit would confirm a registered vehicle. Staff would review unresolved cases before taking action.</p></details>
 <details><summary>How would the system track a visit?</summary><p>Each record would include the date, entry and exit times, camera IDs, parking area, plate, permit status and visible vehicle details when available. Entry and exit cameras measure time inside the lot. They cannot confirm time in a specific space. If the exit is missed, the record stays open for review.</p></details>
 <details><summary>What works today?</summary><p>This is a laptop design preview with fictional records. The next step is testing plate matching and visit timing in Python and SQL. Live camera recognition and management notifications are planned. I want to keep processing local, restrict access to authorized staff and limit how long records are kept.</p></details>
-<a class="feedback" href="#connect">Share feedback on ParkSense AI ↗</a>
+<a class="feedback" href="#connect">Share feedback on ParkCamera.ai ↗</a>
 </section>
 <section id="work"><h2>Selected projects<em>.</em></h2>
 <article class="project"><div><em class="label">01 / Python · Tkinter · JSON</em><h3>TabTap</h3>
@@ -179,3 +179,4 @@ rows.forEach(row=>{
 
 </script>
 </body></html>
+
