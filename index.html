@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rijat Karki — IT student in Alexandria, Virginia</title>
+<meta name="description" content="Python and SQL projects by Rijat Karki, an IT student at Northern Virginia Community College. Explore TabTap and a restaurant reservation database.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23113236'/%3E%3Ctext x='9' y='47' font-family='Arial' font-size='42' font-weight='bold' fill='white'%3ER.%3C/text%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#102f33;--paper:#faf9f4;--accent:#c64326;--line:#ccd5cf;--muted:#415b5b}
+html{scroll-behavior:smooth;scroll-padding-top:28px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Arial,sans-serif}
+.wrap{width:min(1120px,88%);margin:auto}
+a{color:inherit;text-underline-offset:5px}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid #d75a34;outline-offset:5px}
+nav,footer,.row,.buttons,nav div{display:flex;align-items:center;justify-content:space-between;gap:24px}
+nav{padding:25px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:600}
+nav a,.btn{text-decoration:none}
+nav div{gap:clamp(18px,3vw,44px)}
+.brand{font-size:28px;letter-spacing:-2px;line-height:1}
+em,.brand span{color:var(--accent);font-style:normal}
+.hero,.project,.about{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:8%}
+.hero{padding:clamp(58px,7vw,96px) 0}
+.label,small{font:600 12px/1.5 'Courier New',monospace;letter-spacing:1.2px;text-transform:uppercase}
+.status{display:flex;align-items:center;gap:11px;color:#226451}
+.status:before{content:'';width:9px;height:9px;border-radius:100%;background:#25845f;box-shadow:0 0 0 5px #dcefe3;margin-left:5px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(64px,8.25vw,109px);line-height:1.04;letter-spacing:-.077em;margin:24px 0}
+.intro{font-size:clamp(20px,1.85vw,26px);line-height:1.45;letter-spacing:-.025em;max-width:510px;color:var(--muted)}
+.buttons{justify-content:flex-start;flex-wrap:wrap;margin-top:34px;font-weight:bold;font-size:16px}
+.btn,button{display:inline-flex;align-items:center;gap:20px;background:var(--ink);color:white;padding:14px 22px;border-radius:8px}
+.btn:hover,button:hover{background:#235357;color:white}
+figure{margin:0;position:relative;width:94%;justify-self:center}
+img{display:block;width:100%;height:auto;border-radius:48% 48% 12px 12px}
+figcaption{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;font-size:14px;color:var(--muted)}
+.star{position:absolute;width:21%;left:-4%;top:10%;transform:rotate(-12deg)}
+section{border-top:1px solid var(--line);padding:62px 0}
+h2{font-size:clamp(40px,5vw,62px);letter-spacing:-.065em;line-height:1.1}
+h3{font-size:clamp(28px,3vw,38px);letter-spacing:-.045em;line-height:1.12;margin:12px 0 16px}
+.project{padding:52px 0}
+.project+.project{border-top:1px solid var(--line);padding-bottom:0}
+.project p,.about p{color:var(--muted);max-width:530px}
+.project a{display:inline-block;font-weight:bold;margin-top:22px}
+.demo{background:var(--ink);color:white;padding:clamp(20px,3vw,36px);border-radius:16px}
+.demo .label{color:#a7e4cf}
+.demo .row{gap:8px;flex-wrap:wrap}
+.demo hr{border:0;border-top:1px dashed #658083;margin:18px 0}
+.demo strong{font-size:23px;letter-spacing:-1px}
+.demo .row+.row{margin-top:14px}
+button{cursor:pointer;border:1px solid #82a3a2;width:34px;height:34px;padding:0;justify-content:center;font:20px Arial}
+button:disabled{opacity:.45;cursor:default}
+output{font-variant-numeric:tabular-nums}
+.step{display:flex;align-items:center;gap:12px}
+.step output{min-width:22px;text-align:center}
+.schema{padding:30px;background:#e1eeea;border-radius:16px}
+.entity{border:1px solid #b1cdc4;background:white;border-radius:8px;padding:12px 18px}
+.entity code{display:block;font-size:13px;color:#416461}
+.relation{border-left:2px solid #478677;margin-left:22px;padding:12px 16px;font-size:14px}
+.about{align-items:start;grid-template-columns:1fr 1.45fr}
+.about p+p{margin-top:18px}
+.about .label{display:block;margin-top:20px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;flex-wrap:wrap}
+@media(max-width:760px){.hero,.project,.about{grid-template-columns:1fr;gap:36px}.hero{padding:48px 0}figure{max-width:340px;width:85%}nav{font-size:14px;padding:22px 0}nav div{gap:16px}.buttons{margin-top:24px;gap:20px}h1{font-size:clamp(51px,13vw,84px);margin:18px 0}.label{font-size:11px}section,.project{padding:36px 0}.about{gap:20px}.schema{padding:18px}.demo{font-size:15px}.brand{font-size:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<header class="wrap"><nav aria-label="Main"><a href="#top" class="brand" aria-label="Rijat Karki home">RK<span>.</span></a><div><a href="#work">Projects</a><a href="#about">About</a><a href="https://github.com/rijatkarki">GitHub ↗</a></div></nav></header>
+<main class="wrap">
+<div class="hero">
+<div><div class="label status">Open to internships &amp; IT roles</div>
+<h1>Rijat Karki<em>.</em></h1>
+<p class="intro">I’m an IT student building tools for small businesses with Python and SQL. My recent work focuses on how restaurants take orders and manage bookings.</p>
+<div class="buttons"><a class="btn" href="#work">View projects <span aria-hidden="true">↓</span></a><a href="#about">About me</a></div>
+</div>
+<figure><img src="rijat.jpg" alt="Portrait of Rijat Karki" width="1254" height="1254">
+<svg class="star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0V100M0 50H100M15 15L85 85M15 85L85 15" stroke="#f47549" stroke-width="12"/></svg>
+<figcaption><svg width="16" height="18" viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 21S1 12 1 9a8 8 0 0 1 16 0q0 4-8 12Z"/><circle cx="9" cy="9" r="3"/></svg>Alexandria, Virginia, USA</figcaption></figure>
+</div>
+<section id="work"><h2>Selected projects<em>.</em></h2>
+<article class="project"><div><em class="label">01 / Python · Tkinter · JSON</em><h3>TabTap</h3>
+<p>I built a desktop point-of-sale demo that tracks orders, applies rewards and saves itemized receipts. I used JSON so customers can keep their points between visits.</p>
+<a href="https://github.com/rijatkarki/tabtap-pos">View code and tests ↗</a></div>
+<div class="demo" aria-label="Interactive sample order"><div class="row"><strong>TabTap</strong><span class="label">Interactive preview</span></div><hr>
+<div class="row"><span>Chicken dumplings · $10</span><div class="step"><button aria-label="Remove dumplings">−</button><output>1</output><button aria-label="Add dumplings">+</button></div></div>
+<div class="row"><span>Samosa · $5</span><div class="step"><button aria-label="Remove samosa">−</button><output>1</output><button aria-label="Add samosa">+</button></div></div>
+<hr><div class="row"><span>Demo tax (10%)</span><output id="tax">$1.50</output></div>
+<div class="row"><strong>Total</strong><strong><output id="total" aria-live="polite">$16.50</output></strong></div></div></article>
+<article class="project"><div><em class="label">02 / SQL · Team project</em><h3>Restaurant reservation database</h3><p>I designed the customer and reservation tables. Linking bookings to a customer ID lets staff look up repeat visits without entering the same contact details for every booking.</p></div>
+<div class="schema"><div class="entity"><b>Customers</b><code>CustomerID · Name · Phone</code></div><div class="relation">One customer can have many bookings</div><div class="entity"><b>Reservations</b><code>ReservationID · CustomerID · Date</code></div></div></article>
+</section>
+<section id="about" class="about"><div><h2>About me<em>.</em></h2><span class="label">Northern Virginia Community College</span></div>
+<div><p>I study information technology and like figuring out where software can save people time. In TabTap, that meant letting staff go straight from entering an order to checkout.</p>
+<p>I use AI to explore unfamiliar code and debug problems. I check suggestions by running the software and testing cases where a calculation could go wrong.</p>
+<p>I’m open to internships and entry-level IT roles where I can work on business software and automation.</p><div class="buttons"><a class="btn" href="https://github.com/rijatkarki">Visit my GitHub ↗</a></div></div></section>
+</main>
+<footer class="wrap"><span>© Rijat Karki</span><a href="#top">Back to top ↑</a></footer>
+<script>
+const rows = [...document.querySelectorAll('.step')];
+function refresh(){
+  const values = rows.map(row => Number(row.querySelector('output').value));
+  const subtotal = values[0]*10 + values[1]*5;
+  document.getElementById('tax').value = '$'+(subtotal/10).toFixed(2);
+  document.getElementById('total').value = '$'+(subtotal*1.1).toFixed(2);
+}
+rows.forEach(row=>{
+  const [minus,plus]=row.querySelectorAll('button');
+  const quantity=row.querySelector('output');
+  function change(delta){
+    const count=Math.max(0,Math.min(99,Number(quantity.value)+delta));
+    quantity.value=count;
+    minus.disabled=count===0;
+    plus.disabled=count===99;
+    refresh();
+  }
+  minus.onclick=()=>change(-1);
+  plus.onclick=()=>change(1);
+});
+</script>
+</body></html>
